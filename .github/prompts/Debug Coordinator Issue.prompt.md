@@ -49,7 +49,7 @@ Your goal is to diagnose and fix issues with the data update coordinator.
      ```yaml
      logger:
        logs:
-         custom_components.ha_integration_domain: debug
+         custom_components.openmotics: debug
      ```
    - Restart Home Assistant: `./script/develop`
 
@@ -119,9 +119,9 @@ super().__init__(
 
 ## Related Files to Review
 
-- [#file:custom_components/ha_integration_domain/coordinator/base.py]
-- [#file:custom_components/ha_integration_domain/api/client.py]
-- [#file:custom_components/ha_integration_domain/entity/base.py]
+- [#file:custom_components/openmotics/coordinator/base.py]
+- [#file:custom_components/openmotics/api/client.py]
+- [#file:custom_components/openmotics/entity/base.py]
 - [#file:config/configuration.yaml] - for log levels
 - [#file:config/home-assistant.log] - for error traces
 
